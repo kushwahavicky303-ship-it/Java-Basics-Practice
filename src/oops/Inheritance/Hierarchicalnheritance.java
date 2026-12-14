@@ -13,6 +13,9 @@ public class Hierarchicalnheritance {
         c1.meow();
         d1.displayAnimal();
         c1.displayAnimal();
+//        Animal1 a1 = new Animal1();
+//        a1.name = "jimmy";
+//    a1.displayAnimal();it can call only its own method
     }
 }
 class Animal1{
