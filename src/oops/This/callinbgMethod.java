@@ -15,3 +15,4 @@ class Student{
         this.study();
     }
 }
+//this.study() current object ka study() method call karta hai.
