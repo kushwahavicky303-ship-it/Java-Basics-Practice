@@ -9,7 +9,7 @@ public class callingConstructor {
 }
 class Employee {
     Employee() {
-        this(50000);
+        this(50000);//this(50000) calls the parameterized constructor of the same class.
         System.out.println("Default constructor");
     }
     Employee(int salary) {
